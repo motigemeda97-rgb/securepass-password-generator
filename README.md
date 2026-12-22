@@ -1,39 +1,34 @@
-<<<<<<< HEAD
-
-
-## 🌐 Live Demo
-
-**Try SecurePass here:** [Live Demo](YOUR-GITHUB-PAGES-URL)
 
 #  SecurePass – Password Generator
 
-SecurePass is a modern, responsive password generator built with HTML, CSS, and JavaScript. It helps users generate strong random passwords with customizable options.
+A modern, responsive password generator built with HTML, CSS, and JavaScript.
 
-##  Features
+##  Live Demo
+
+[**Open SecurePass Website**](https://motigemeda97-rgb.github.io/securepass-password-generator/)
+
+##✨ Features
 
 - Generate random passwords.
 - Customize password length (8–64 characters).
-- Include uppercase letters.
-- Include lowercase letters.
-- Include numbers.
-- Include special characters.
-- Copy generated passwords to the clipboard.
+- Uppercase and lowercase letters.
+- Numbers and special characters.
+- Copy passwords to clipboard.
 - Password strength indicator.
-- Responsive design for mobile and desktop.
+- Responsive design.
 - Cryptographically secure random generation.
 
-##  Technologies Used
+##  Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 - Web Crypto API
 
-##  Project Structure
+## Project Structure
 
 ```text
 securepass-password-generator/
-│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -42,28 +37,23 @@ securepass-password-generator/
 
 ##  How to Run
 
-1. Clone this repository:
+1. Clone the repository:
 
    ```bash
-   git clone YOUR-REPOSITORY-URL
+   git clone https://github.com/motigemeda97-rgb/securepass-password-generator.git
    ```
 
 2. Open the project folder.
-
 3. Open `index.html` in your browser.
 
 ##  Security
 
-SecurePass uses the browser's Web Crypto API to generate random values securely.
+SecurePass uses the browser's Web Crypto API for secure random number generation.
 
-## Author
+## 👨 Author
 
-Developed as a frontend web development project.
+Developed by motigemeda97-rgb.
 
-## License
+##  License
 
-This project is open-source and available for learning and educational purposes.
-=======
-# securepass-password-generator
-A modern password generator built with HTML, CSS and JavaScript
->>>>>>> 182a7355da244c90c32b46d45262e1c4ee9ca557
+Available for educational and learning purposes.
