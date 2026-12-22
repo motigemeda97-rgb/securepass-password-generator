@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 ## 🌐 Live Demo
@@ -62,3 +63,7 @@ Developed as a frontend web development project.
 ## License
 
 This project is open-source and available for learning and educational purposes.
+=======
+# securepass-password-generator
+A modern password generator built with HTML, CSS and JavaScript
+>>>>>>> 182a7355da244c90c32b46d45262e1c4ee9ca557
